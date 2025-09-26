@@ -4,8 +4,8 @@ const resultadoDiv = document.getElementById("resultado");
 
 
 //botao.addEventListener('click', () => {
-    resultadoDiv.textContent = ("só a cabecinha")
-    alert("Só a goiaba!")
+    resultadoDiv.textContent = ("veja a gorjeta aqui");
+    alert("seja bem vindo ao calculador de gorjetas");
     console.log("Eu sei, mas não sei como provar")
 //})
 
